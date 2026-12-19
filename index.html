@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CetiRun × Orca Agent Runtime Demo</title>
+    <meta
+      name="description"
+      content="CetiRun × Orca Agent Runtime Demo：面向移动端的中文 H5 单页站点，展示托管运行时、企业身份、AI Gateway 与 GitHub 集成能力。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__badge">移动端优先 · 中文 H5 Demo</div>
+        <h1>CetiRun × Orca Agent Runtime Demo</h1>
+        <p class="hero__lead">
+          面向企业场景的 Agent Runtime 展示页，聚焦 CetiRun 在 AKS
+          上托管、接入与交付 Orca Agent 的关键能力。
+        </p>
+        <div class="hero__actions">
+          <button id="tipButton" class="primary-button" type="button">
+            查看当前时间与随机小贴士
+          </button>
+        </div>
+        <section class="tip-panel" aria-live="polite" aria-atomic="true">
+          <p class="tip-panel__label">实时提示</p>
+          <div id="tipResult" class="tip-panel__content">
+            <p>点击按钮，获取一条运行时洞察。</p>
+          </div>
+        </section>
+      </header>
+
+      <main>
+        <section class="capabilities" aria-labelledby="capabilities-title">
+          <div class="section-heading">
+            <p class="section-heading__eyebrow">核心能力</p>
+            <h2 id="capabilities-title">为企业级 Agent 交付准备的六项能力</h2>
+            <p>
+              从托管运行环境到身份与代码协同，帮助团队以更稳定、可治理的方式运行 Orca Agent。
+            </p>
+          </div>
+
+          <div class="capability-grid">
+            <article class="capability-card">
+              <span class="capability-card__tag">01 · Runtime</span>
+              <h3>托管运行时</h3>
+              <p>
+                在 CetiRun 平台上为 Orca Agent 提供一致、可扩展的运行环境，降低环境配置与维护成本。
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-card__tag">02 · Identity</span>
+              <h3>Entra 企业身份</h3>
+              <p>
+                对接 Microsoft Entra 企业身份体系，帮助团队统一认证、授权与访问边界控制。
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-card__tag">03 · Gateway</span>
+              <h3>AI Gateway</h3>
+              <p>
+                通过统一 AI Gateway 管理模型接入、调用策略与治理流程，方便在企业环境中稳定扩展。
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-card__tag">04 · Workspace</span>
+              <h3>持久化 HOME</h3>
+              <p>
+                为运行中的 Agent 保留持续可用的 HOME 目录与工作上下文，支持跨会话积累与恢复。
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-card__tag">05 · Skills</span>
+              <h3>技能共享</h3>
+              <p>
+                让团队将常用流程封装为技能，在不同 Agent 与任务之间复用一致的工程经验与操作规范。
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-card__tag">06 · Delivery</span>
+              <h3>GitHub 集成</h3>
+              <p>
+                将代码仓库、工作流与页面发布连接起来，让 Demo、自动化流程与交付链路保持同步。
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">Built by Orca agent on CetiRun (AKS)</footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

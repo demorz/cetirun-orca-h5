@@ -1,0 +1,232 @@
+:root {
+  --bg: #07111f;
+  --bg-accent: radial-gradient(circle at top, rgba(26, 178, 255, 0.28), transparent 42%),
+    linear-gradient(180deg, #0a1830 0%, #07111f 55%, #050b15 100%);
+  --surface: rgba(10, 22, 43, 0.78);
+  --surface-strong: rgba(8, 18, 37, 0.96);
+  --border: rgba(134, 197, 255, 0.18);
+  --text: #f4f8ff;
+  --muted: #b6c8e6;
+  --accent: #4fd1ff;
+  --accent-strong: #1fb6ff;
+  --shadow: 0 20px 50px rgba(1, 7, 18, 0.35);
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --radius-sm: 999px;
+  --max-width: 1120px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
+  color: var(--text);
+  background: var(--bg-accent), var(--bg);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(135deg, rgba(79, 209, 255, 0.08), transparent 40%, rgba(45, 76, 255, 0.1));
+}
+
+.page-shell {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 32px, var(--max-width));
+  margin: 0 auto;
+  padding: 24px 0 40px;
+}
+
+.hero,
+.capabilities {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+}
+
+.hero {
+  padding: 28px 20px;
+  border-radius: var(--radius-lg);
+}
+
+.hero__badge,
+.capability-card__tag,
+.section-heading__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(79, 209, 255, 0.12);
+  border: 1px solid rgba(79, 209, 255, 0.22);
+  color: #d8f5ff;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+.hero h1,
+.section-heading h2,
+.capability-card h3 {
+  margin: 0;
+}
+
+.hero h1 {
+  margin-top: 16px;
+  font-size: clamp(2rem, 8vw, 4rem);
+  line-height: 1.05;
+}
+
+.hero__lead,
+.section-heading p,
+.capability-card p,
+.tip-panel__content p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.hero__lead {
+  margin-top: 16px;
+  max-width: 38rem;
+  font-size: 1rem;
+}
+
+.hero__actions {
+  margin-top: 24px;
+}
+
+.primary-button {
+  width: 100%;
+  min-height: 52px;
+  border: 0;
+  border-radius: 16px;
+  padding: 14px 20px;
+  font: inherit;
+  font-weight: 700;
+  color: #00101c;
+  background: linear-gradient(135deg, #7ce6ff, var(--accent-strong));
+  box-shadow: 0 16px 32px rgba(31, 182, 255, 0.26);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+}
+
+.primary-button:focus-visible {
+  outline: 3px solid rgba(124, 230, 255, 0.6);
+  outline-offset: 3px;
+}
+
+.tip-panel {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--surface-strong);
+  border: 1px solid rgba(134, 197, 255, 0.16);
+}
+
+.tip-panel__label {
+  margin: 0 0 10px;
+  color: #d8f5ff;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.tip-panel__content {
+  display: grid;
+  gap: 10px;
+}
+
+.tip-line strong {
+  color: var(--text);
+}
+
+.capabilities {
+  margin-top: 20px;
+  padding: 24px 20px;
+  border-radius: var(--radius-lg);
+}
+
+.section-heading {
+  display: grid;
+  gap: 14px;
+}
+
+.capability-grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.capability-card {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(180deg, rgba(15, 31, 58, 0.95), rgba(9, 20, 38, 0.96));
+  border: 1px solid rgba(134, 197, 255, 0.14);
+}
+
+.capability-card h3 {
+  font-size: 1.2rem;
+}
+
+.site-footer {
+  padding: 24px 8px 0;
+  text-align: center;
+  color: rgba(244, 248, 255, 0.76);
+  font-size: 0.95rem;
+}
+
+@media (min-width: 720px) {
+  .page-shell {
+    width: min(100% - 48px, var(--max-width));
+    padding-top: 36px;
+  }
+
+  .hero,
+  .capabilities {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .primary-button {
+    width: auto;
+    min-width: 280px;
+  }
+
+  .capability-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1040px) {
+  .hero {
+    padding: 40px;
+  }
+
+  .capabilities {
+    padding: 32px 40px;
+  }
+
+  .capability-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

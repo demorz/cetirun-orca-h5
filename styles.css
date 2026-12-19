@@ -9,6 +9,8 @@
   --muted: #b6c8e6;
   --accent: #4fd1ff;
   --accent-strong: #1fb6ff;
+  --accent-soft: #8fa7ff;
+  --accent-ice: #dcf8ff;
   --shadow: 0 20px 50px rgba(1, 7, 18, 0.35);
   --radius-lg: 24px;
   --radius-md: 18px;
@@ -84,10 +86,52 @@ body::before {
   margin: 0;
 }
 
-.hero h1 {
+.hero__title {
   margin-top: 16px;
+  display: grid;
+  gap: 10px;
+  max-width: 11ch;
   font-size: clamp(2rem, 8vw, 4rem);
-  line-height: 1.05;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+  text-shadow: 0 10px 32px rgba(2, 10, 23, 0.5);
+}
+
+.hero__title-prefix {
+  display: block;
+  font-size: clamp(0.92rem, 2.8vw, 1.12rem);
+  line-height: 1.2;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(220, 248, 255, 0.9);
+}
+
+.hero__title-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.08em 0.22em;
+  align-items: baseline;
+}
+
+.hero__title-word {
+  display: inline-block;
+}
+
+.hero__title-word--brand {
+  background: linear-gradient(135deg, var(--accent-ice) 0%, #93ebff 34%, var(--accent) 68%, var(--accent-soft) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 26px rgba(79, 209, 255, 0.18);
+}
+
+.hero__title-word--primary {
+  color: var(--text);
+}
+
+.hero__title-word--soft {
+  color: #c0ceff;
 }
 
 .hero__lead,
@@ -220,6 +264,10 @@ body::before {
 @media (min-width: 1040px) {
   .hero {
     padding: 40px;
+  }
+
+  .hero__title {
+    max-width: 13ch;
   }
 
   .capabilities {

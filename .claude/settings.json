@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git remote add origin https://github.com/demorz/cetirun-orca-h5.git)",
+      "Bash(git push -u origin demorz/feat-cetirun-orca-mobile:main)",
+      "Bash(gh repo edit demorz/cetirun-orca-h5 --default-branch main)",
+      "Bash(gh api repos/demorz/cetirun-orca-h5/pages*)",
+      "Bash(gh run list*)",
+      "Bash(gh run view*)",
+      "Bash(gh repo view demorz/cetirun-orca-h5*)"
+    ]
+  }
+}
